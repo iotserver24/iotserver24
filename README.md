@@ -69,6 +69,15 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
 </p>
 
+## 🎁 GitHub Wrapped
+
+<p align="center">
+  <img src="./git-wrapped2024.webp" width="49%" alt="2024 Year in Code — 2,602 contributions" />
+  <img src="./git-wrapped2025.webp" width="49%" alt="2025 Year in Code — 4,158 contributions" />
+  <br/>
+  <img src="./git-wrapped2026.webp" width="70%" alt="My 2026 — 9,749 commits, Top 0.5%" />
+</p>
+
 ## 💖 Support Me
 
 <p align="center">
