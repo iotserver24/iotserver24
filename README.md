@@ -52,7 +52,7 @@
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iotserver24&custom_title=%F0%9F%93%88+Contribution+Timeline&bg_color=0D1117&color=DC143C&line=DC143C&point=FF0000&area_color=DC143C&area=true&hide_border=true&title_color=DC143C" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=iotserver24&custom_title=%F0%9F%93%88+Contribution+Timeline&bg_color=0D1117&color=DC143C&line=DC143C&point=FF0000&area_color=DC143C&area=true&hide_border=true&title_color=DC143C" alt="Contribution Graph" />
 </p>
 
 ## 🐍 Contribution Snake
@@ -76,17 +76,4 @@
   <img src="./git-wrapped2025.webp" width="49%" alt="2025 Year in Code — 4,158 contributions" />
   <br/>
   <img src="./git-wrapped2026.webp" width="70%" alt="My 2026 — 9,749 commits, Top 0.5%" />
-</p>
-
-## 💖 Support Me
-
-<p align="center">
-  <a href="https://buymeacoffee.com/r3ap3redit">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
-  </a>
-  &nbsp;
-  <a href="https://razorpay.me/@R3AP3Redit">
-    <img src="https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=3395FF" alt="Razorpay(in INR and dollars as well)" />
-  
-  </a>
 </p>
