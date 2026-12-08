@@ -19,7 +19,7 @@
 </p>
 
 - website: **<https://anishkumar.tech>**
-- 📫 How to reach me: **<iotserver24@gmail.com>**
+- 📫 How to reach me: **<anish@superchargeai.in>**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
